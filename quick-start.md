@@ -24,7 +24,7 @@
 1. 从 GitHub 克隆项目仓库：
 
 ```bash
-git clone https://github.com/yourusername/LC76G_Pico.git
+git clone https://github.com/musicaJack/LC76G_Pico.git
 cd LC76G_Pico
 ```
 

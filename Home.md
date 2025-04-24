@@ -36,4 +36,4 @@ LC76G_Pico 是一个基于 Raspberry Pi Pico 微控制器和 L76X GPS 模块的�
 如有任何问题或建议，欢迎通过以下方式联系：
 
 - 电子邮箱：yinyue@beingdigital.cn
-- 技术问题讨论：请访问本项目的 [GitHub Wiki](https://github.com/yourusername/LC76G_Pico/wiki) 或在 [论坛](https://github.com/yourusername/LC76G_Pico/discussions) 中发起讨论 
+- 技术问题讨论：请访问本项目的 [GitHub Wiki](https://github.com/musicaJack/LC76G_Pico/wiki) 或在 [论坛](https://github.com/musicaJack/LC76G_Pico/discussions) 中发起讨论 
